@@ -1,6 +1,8 @@
-# Hello👋! I am Ujjwal -  Web3 Security Researcher.
+Hi, I'm Ujjwal 👋
 
-![GitHub Banner](./assets/banner.jpg)
+Proven, not just tested.
+
+I'm a technical writer and researcher at RareSkills. I write about formal verification, and I'm learning it the hard way: by proving things in Lean 4.
 
 
 
